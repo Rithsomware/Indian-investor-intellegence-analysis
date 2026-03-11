@@ -1,0 +1,9 @@
+Flask
+joblib
+numpy
+matplotlib
+scikit-learn
+python-dotenv
+google-generativeai
+pandas
+seaborn
